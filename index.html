@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background: #f4f1ea;
+      color: #202124;
+    }
+    .card {
+      max-width: 600px;
+      margin: auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    }
+    button {
+      padding: 0.7rem 1.2rem;
+      border: 0;
+      border-radius: 6px;
+      background: #6c63ff;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 id="greeting">Hello, random visitor!</h1>
+    <p>This is a little page assembled entirely by chance.</p>
+    <button type="button" onclick="changeGreeting()">Surprise me</button>
+  </main>
+
+  <script>
+    const greetings = [
+      "Hello, random visitor!",
+      "Welcome aboard!",
+      "Good to see you!",
+      "A splendid day awaits!"
+    ];
+
+    function changeGreeting() {
+      const greeting = document.querySelector("#greeting");
+      greeting.textContent = greetings[Math.floor(Math.random() * greetings.length)];
+    }
+  </script>
+</body>
+</html>
